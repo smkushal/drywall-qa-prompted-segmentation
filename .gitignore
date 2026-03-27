@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+env/
+
+# Data & outputs (too large / derived)
+data/
+outputs/
+
+# Reports (derived assets)
+reports/assets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+

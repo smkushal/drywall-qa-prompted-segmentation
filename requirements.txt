@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+transformers
+segmentation-models-pytorch
+opencv-python
+Pillow
+numpy
+pandas
+scikit-learn
+tqdm
+matplotlib
+pyyaml

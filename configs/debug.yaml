@@ -1,0 +1,32 @@
+seed: 42
+
+paths:
+  raw_data_dir: data/raw
+  processed_data_dir: data/processed
+  split_csv: data/processed/splits.csv
+  checkpoints_dir: outputs/checkpoints
+  predictions_dir: outputs/predictions
+  report_assets_dir: reports/assets
+
+prompts:
+  crack:
+    - segment crack
+    - segment wall crack
+  taping_area:
+    - segment taping area
+    - segment joint/tape
+    - segment drywall seam
+
+training:
+  encoder_name: resnet34
+  image_size: 256
+  batch_size: 2
+  num_workers: 0
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  epochs: 2
+  val_every: 1
+
+evaluation:
+  threshold: 0.5
+
